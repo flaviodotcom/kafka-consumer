@@ -6,7 +6,7 @@ ARG JAR_FILE=target/*.jar
 USER root
 
 # COPY client.truststore.jks /etc/ssl/client.truststore.jks
-COPY ${JAR_FILE} /deployments/kafka-consumer.jar
+COPY ${JAR_FILE} kafka-consumer.jar
 
 RUN cp kafka-consumer.jar /deployments
 
