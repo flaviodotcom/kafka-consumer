@@ -4,7 +4,7 @@ EXPOSE 8443
 ARG JAR_FILE=target/*.jar
 # COPY client.truststore.jks /etc/ssl/client.truststore.jks
 COPY ${JAR_FILE} kafka-consumer.jar
-RUN cp kafka-consumer.jar /deployments
+RUN sudo cp kafka-consumer.jar /deployments
 
 USER 1001
 
