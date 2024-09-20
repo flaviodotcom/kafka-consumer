@@ -30,10 +30,10 @@ public class MessageKafkaTest {
     }
 
     @Test
-    public void testMessageKafkaEmptyObjects() {
+    public void testMessageKafkaIsEmpty() {
         String message = "{ \"eventType\": \"REGISTER\", \"clientId\":\"portal\", \"userId\":\"9a78a04d-b1d0-4008-8942-750faa888a6c\", \"username\":\"\", \"time\":\"\", \"details\":{identity_provider=idp.rj, register_method=broker, identity_provider_identity=10290789710, code_id=26191037-8b31-408d-9702-71a8cf6d3af7, email=rcamargo1011@gmail.com, username=10290789710} }";
 
         MessageKafka result = new MessageKafka("idp.portal-rj-prd", message);
-        assertEquals("", result.getUsername());
+        assertEquals(0L, result.getTime());
     }
 }
