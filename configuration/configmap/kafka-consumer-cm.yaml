@@ -1,0 +1,8 @@
+apiVersion: v1
+data:
+  URL_AMQSTREAMS: "<CHANGE_ME_KAFKA_BOOTSTRAP>:9092"
+  GROUP_ID_CONFIG: "<CHANGE_ME_CONSUMER_GROUP>"
+  SECURITY_PROTOCOL: "SSL"
+kind: ConfigMap
+metadata:
+  name: kafka-consumer-cm
