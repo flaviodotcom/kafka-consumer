@@ -8,6 +8,7 @@
 	<version>1.0.0</version>
 	<packaging>jar</packaging>
 	<name>kafka-consumer-application</name>
+	<description>Lightweight Kafka consumer service for processing and persisting event data.</description>
 
 	<parent>
 		<groupId>org.springframework.boot</groupId>
